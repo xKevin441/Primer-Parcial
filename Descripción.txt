@@ -1,0 +1,5 @@
+Descripción
+Cuadernillo 6
+El dataset se utiliza para predecir si una solicitud de crédito debe ser aprobada o no, basándose en diferentes características del solicitante.
+El dataset viene en formato .data y no contiene encabezados por lo que se debe incluir manualmente.
+La variable objetivo es la columna A16 que representa "+" si la soliciud es aceptada y "-" si es rechazada
